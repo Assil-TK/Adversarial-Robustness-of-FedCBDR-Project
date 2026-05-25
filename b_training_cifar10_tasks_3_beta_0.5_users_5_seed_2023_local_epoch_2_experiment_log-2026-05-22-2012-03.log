@@ -1,0 +1,224 @@
+2026-05-22 20:12:07,897 - __main__ - INFO - Epoch 0 Loss 0.9272
+2026-05-22 20:12:10,186 - __main__ - INFO - Epoch 1 Loss 0.7517
+2026-05-22 20:12:12,373 - __main__ - INFO - Epoch 0 Loss 0.5339
+2026-05-22 20:12:14,304 - __main__ - INFO - Epoch 1 Loss 0.3641
+2026-05-22 20:12:17,784 - __main__ - INFO - Epoch 0 Loss 0.5144
+2026-05-22 20:12:21,379 - __main__ - INFO - Epoch 1 Loss 0.3084
+2026-05-22 20:12:27,323 - __main__ - INFO - Epoch 0 Loss 0.4841
+2026-05-22 20:12:32,932 - __main__ - INFO - Epoch 1 Loss 0.3330
+2026-05-22 20:12:37,064 - __main__ - INFO - Epoch 0 Loss 0.4015
+2026-05-22 20:12:40,605 - __main__ - INFO - Epoch 1 Loss 0.2038
+2026-05-22 20:12:41,975 - __main__ - INFO - Task 0, Epoch 1/5 =>  Test_accy 46.80
+2026-05-22 20:12:44,623 - __main__ - INFO - Epoch 0 Loss 1.8264
+2026-05-22 20:12:47,037 - __main__ - INFO - Epoch 1 Loss 0.7641
+2026-05-22 20:12:49,676 - __main__ - INFO - Epoch 0 Loss 1.7491
+2026-05-22 20:12:51,820 - __main__ - INFO - Epoch 1 Loss 0.6178
+2026-05-22 20:12:55,378 - __main__ - INFO - Epoch 0 Loss 0.4760
+2026-05-22 20:12:58,628 - __main__ - INFO - Epoch 1 Loss 0.2919
+2026-05-22 20:13:04,107 - __main__ - INFO - Epoch 0 Loss 0.3740
+2026-05-22 20:13:09,475 - __main__ - INFO - Epoch 1 Loss 0.2887
+2026-05-22 20:13:12,846 - __main__ - INFO - Epoch 0 Loss 1.5913
+2026-05-22 20:13:16,026 - __main__ - INFO - Epoch 1 Loss 0.3903
+2026-05-22 20:13:17,175 - __main__ - INFO - Task 0, Epoch 2/5 =>  Test_accy 56.20
+2026-05-22 20:13:19,723 - __main__ - INFO - Epoch 0 Loss 1.3907
+2026-05-22 20:13:22,214 - __main__ - INFO - Epoch 1 Loss 0.7920
+2026-05-22 20:13:24,377 - __main__ - INFO - Epoch 0 Loss 0.2842
+2026-05-22 20:13:26,317 - __main__ - INFO - Epoch 1 Loss 0.2098
+2026-05-22 20:13:29,708 - __main__ - INFO - Epoch 0 Loss 0.7905
+2026-05-22 20:13:32,926 - __main__ - INFO - Epoch 1 Loss 0.3335
+2026-05-22 20:13:38,642 - __main__ - INFO - Epoch 0 Loss 0.6944
+2026-05-22 20:13:43,854 - __main__ - INFO - Epoch 1 Loss 0.2969
+2026-05-22 20:13:47,258 - __main__ - INFO - Epoch 0 Loss 0.2248
+2026-05-22 20:13:50,706 - __main__ - INFO - Epoch 1 Loss 0.1553
+2026-05-22 20:13:52,240 - __main__ - INFO - Task 0, Epoch 3/5 =>  Test_accy 58.53
+2026-05-22 20:13:54,881 - __main__ - INFO - Epoch 0 Loss 2.8832
+2026-05-22 20:13:57,238 - __main__ - INFO - Epoch 1 Loss 1.0770
+2026-05-22 20:13:59,516 - __main__ - INFO - Epoch 0 Loss 3.5071
+2026-05-22 20:14:01,500 - __main__ - INFO - Epoch 1 Loss 0.6738
+2026-05-22 20:14:05,165 - __main__ - INFO - Epoch 0 Loss 0.2476
+2026-05-22 20:14:08,691 - __main__ - INFO - Epoch 1 Loss 0.2129
+2026-05-22 20:14:14,174 - __main__ - INFO - Epoch 0 Loss 0.2549
+2026-05-22 20:14:19,440 - __main__ - INFO - Epoch 1 Loss 0.2370
+2026-05-22 20:14:23,297 - __main__ - INFO - Epoch 0 Loss 2.2981
+2026-05-22 20:14:26,588 - __main__ - INFO - Epoch 1 Loss 0.5177
+2026-05-22 20:14:27,761 - __main__ - INFO - Task 0, Epoch 4/5 =>  Test_accy 43.17
+2026-05-22 20:14:30,133 - __main__ - INFO - Epoch 0 Loss 1.5384
+2026-05-22 20:14:32,436 - __main__ - INFO - Epoch 1 Loss 0.8391
+2026-05-22 20:14:34,672 - __main__ - INFO - Epoch 0 Loss 0.4766
+2026-05-22 20:14:36,794 - __main__ - INFO - Epoch 1 Loss 0.2557
+2026-05-22 20:14:40,616 - __main__ - INFO - Epoch 0 Loss 1.0361
+2026-05-22 20:14:43,939 - __main__ - INFO - Epoch 1 Loss 0.2888
+2026-05-22 20:14:49,310 - __main__ - INFO - Epoch 0 Loss 0.8035
+2026-05-22 20:14:54,768 - __main__ - INFO - Epoch 1 Loss 0.2599
+2026-05-22 20:14:58,285 - __main__ - INFO - Epoch 0 Loss 0.3013
+2026-05-22 20:15:01,504 - __main__ - INFO - Epoch 1 Loss 0.1896
+2026-05-22 20:15:02,620 - __main__ - INFO - Task 0, Epoch 5/5 =>  Test_accy 57.93
+2026-05-22 20:15:29,472 - __main__ - INFO - After Task 0 | Clean Acc: 57.93
+2026-05-22 20:15:32,449 - __main__ - INFO - After Task 0 | FGSM Acc: 53.83
+2026-05-22 20:15:33,830 - __main__ - INFO - After Task 0 | ASR: 44.30
+2026-05-22 20:15:33,954 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(12), np.int64(1): np.int64(35), np.int64(2): np.int64(43), np.int64(3): np.int64(323), np.int64(4): np.int64(125), np.int64(5): np.int64(2468)}
+2026-05-22 20:15:37,337 - __main__ - INFO - Epoch 0 Loss CE 0.9366
+2026-05-22 20:15:40,835 - __main__ - INFO - Epoch 1 Loss CE 0.8379
+2026-05-22 20:15:40,942 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(35), np.int64(2): np.int64(55), np.int64(3): np.int64(596), np.int64(4): np.int64(26), np.int64(5): np.int64(434)}
+2026-05-22 20:15:42,520 - __main__ - INFO - Epoch 0 Loss CE 1.3617
+2026-05-22 20:15:43,996 - __main__ - INFO - Epoch 1 Loss CE 0.9555
+2026-05-22 20:15:44,100 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(49), np.int64(1): np.int64(41), np.int64(3): np.int64(2391), np.int64(4): np.int64(3892)}
+2026-05-22 20:15:51,226 - __main__ - INFO - Epoch 0 Loss CE 0.6296
+2026-05-22 20:15:58,618 - __main__ - INFO - Epoch 1 Loss CE 0.3449
+2026-05-22 20:15:58,713 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(90), np.int64(3): np.int64(44), np.int64(4): np.int64(5), np.int64(5): np.int64(83)}
+2026-05-22 20:15:59,164 - __main__ - INFO - Epoch 0 Loss CE 2.4057
+2026-05-22 20:15:59,499 - __main__ - INFO - Epoch 1 Loss CE 1.3960
+2026-05-22 20:15:59,594 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(8), np.int64(1): np.int64(1), np.int64(2): np.int64(81), np.int64(3): np.int64(1646), np.int64(4): np.int64(952), np.int64(5): np.int64(2015)}
+2026-05-22 20:16:05,002 - __main__ - INFO - Epoch 0 Loss CE 0.9721
+2026-05-22 20:16:10,163 - __main__ - INFO - Epoch 1 Loss CE 0.7200
+2026-05-22 20:16:15,185 - __main__ - INFO - Task 1, Epoch 1/5 =>  Test_accy 29.40
+2026-05-22 20:16:15,207 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(12), np.int64(1): np.int64(35), np.int64(2): np.int64(43), np.int64(3): np.int64(323), np.int64(4): np.int64(125), np.int64(5): np.int64(2468)}
+2026-05-22 20:16:18,621 - __main__ - INFO - Epoch 0 Loss CE 0.6486
+2026-05-22 20:16:21,700 - __main__ - INFO - Epoch 1 Loss CE 0.5027
+2026-05-22 20:16:21,830 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(35), np.int64(2): np.int64(55), np.int64(3): np.int64(596), np.int64(4): np.int64(26), np.int64(5): np.int64(434)}
+2026-05-22 20:16:23,653 - __main__ - INFO - Epoch 0 Loss CE 0.8425
+2026-05-22 20:16:25,111 - __main__ - INFO - Epoch 1 Loss CE 0.7003
+2026-05-22 20:16:25,290 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(49), np.int64(1): np.int64(41), np.int64(3): np.int64(2391), np.int64(4): np.int64(3892)}
+2026-05-22 20:16:32,141 - __main__ - INFO - Epoch 0 Loss CE 0.4412
+2026-05-22 20:16:38,520 - __main__ - INFO - Epoch 1 Loss CE 0.3373
+2026-05-22 20:16:38,663 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(90), np.int64(3): np.int64(44), np.int64(4): np.int64(5), np.int64(5): np.int64(83)}
+2026-05-22 20:16:39,238 - __main__ - INFO - Epoch 0 Loss CE 3.0406
+2026-05-22 20:16:39,563 - __main__ - INFO - Epoch 1 Loss CE 2.0012
+2026-05-22 20:16:39,741 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(8), np.int64(1): np.int64(1), np.int64(2): np.int64(81), np.int64(3): np.int64(1646), np.int64(4): np.int64(952), np.int64(5): np.int64(2015)}
+2026-05-22 20:16:45,013 - __main__ - INFO - Epoch 0 Loss CE 0.7421
+2026-05-22 20:16:49,830 - __main__ - INFO - Epoch 1 Loss CE 0.6662
+2026-05-22 20:16:54,354 - __main__ - INFO - Task 1, Epoch 2/5 =>  Test_accy 32.90
+2026-05-22 20:16:54,367 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(12), np.int64(1): np.int64(35), np.int64(2): np.int64(43), np.int64(3): np.int64(323), np.int64(4): np.int64(125), np.int64(5): np.int64(2468)}
+2026-05-22 20:16:57,899 - __main__ - INFO - Epoch 0 Loss CE 0.7337
+2026-05-22 20:17:01,157 - __main__ - INFO - Epoch 1 Loss CE 0.4958
+2026-05-22 20:17:01,253 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(35), np.int64(2): np.int64(55), np.int64(3): np.int64(596), np.int64(4): np.int64(26), np.int64(5): np.int64(434)}
+2026-05-22 20:17:02,810 - __main__ - INFO - Epoch 0 Loss CE 0.7870
+2026-05-22 20:17:04,251 - __main__ - INFO - Epoch 1 Loss CE 0.6780
+2026-05-22 20:17:04,357 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(49), np.int64(1): np.int64(41), np.int64(3): np.int64(2391), np.int64(4): np.int64(3892)}
+2026-05-22 20:17:11,180 - __main__ - INFO - Epoch 0 Loss CE 0.3878
+2026-05-22 20:17:18,088 - __main__ - INFO - Epoch 1 Loss CE 0.3109
+2026-05-22 20:17:18,178 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(90), np.int64(3): np.int64(44), np.int64(4): np.int64(5), np.int64(5): np.int64(83)}
+2026-05-22 20:17:18,622 - __main__ - INFO - Epoch 0 Loss CE 2.2975
+2026-05-22 20:17:18,934 - __main__ - INFO - Epoch 1 Loss CE 1.6273
+2026-05-22 20:17:19,033 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(8), np.int64(1): np.int64(1), np.int64(2): np.int64(81), np.int64(3): np.int64(1646), np.int64(4): np.int64(952), np.int64(5): np.int64(2015)}
+2026-05-22 20:17:24,235 - __main__ - INFO - Epoch 0 Loss CE 0.7129
+2026-05-22 20:17:29,488 - __main__ - INFO - Epoch 1 Loss CE 0.6379
+2026-05-22 20:17:33,629 - __main__ - INFO - Task 1, Epoch 3/5 =>  Test_accy 36.33
+2026-05-22 20:17:33,639 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(12), np.int64(1): np.int64(35), np.int64(2): np.int64(43), np.int64(3): np.int64(323), np.int64(4): np.int64(125), np.int64(5): np.int64(2468)}
+2026-05-22 20:17:37,012 - __main__ - INFO - Epoch 0 Loss CE 0.6092
+2026-05-22 20:17:40,295 - __main__ - INFO - Epoch 1 Loss CE 0.4745
+2026-05-22 20:17:40,429 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(35), np.int64(2): np.int64(55), np.int64(3): np.int64(596), np.int64(4): np.int64(26), np.int64(5): np.int64(434)}
+2026-05-22 20:17:42,230 - __main__ - INFO - Epoch 0 Loss CE 0.7133
+2026-05-22 20:17:43,797 - __main__ - INFO - Epoch 1 Loss CE 0.6205
+2026-05-22 20:17:43,966 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(49), np.int64(1): np.int64(41), np.int64(3): np.int64(2391), np.int64(4): np.int64(3892)}
+2026-05-22 20:17:50,734 - __main__ - INFO - Epoch 0 Loss CE 0.3899
+2026-05-22 20:17:57,315 - __main__ - INFO - Epoch 1 Loss CE 0.3037
+2026-05-22 20:17:57,450 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(90), np.int64(3): np.int64(44), np.int64(4): np.int64(5), np.int64(5): np.int64(83)}
+2026-05-22 20:17:58,054 - __main__ - INFO - Epoch 0 Loss CE 2.1823
+2026-05-22 20:17:58,413 - __main__ - INFO - Epoch 1 Loss CE 1.7527
+2026-05-22 20:17:58,557 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(8), np.int64(1): np.int64(1), np.int64(2): np.int64(81), np.int64(3): np.int64(1646), np.int64(4): np.int64(952), np.int64(5): np.int64(2015)}
+2026-05-22 20:18:03,813 - __main__ - INFO - Epoch 0 Loss CE 0.6527
+2026-05-22 20:18:08,705 - __main__ - INFO - Epoch 1 Loss CE 0.6042
+2026-05-22 20:18:13,649 - __main__ - INFO - Task 1, Epoch 4/5 =>  Test_accy 35.82
+2026-05-22 20:18:13,663 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(12), np.int64(1): np.int64(35), np.int64(2): np.int64(43), np.int64(3): np.int64(323), np.int64(4): np.int64(125), np.int64(5): np.int64(2468)}
+2026-05-22 20:18:17,393 - __main__ - INFO - Epoch 0 Loss CE 0.6450
+2026-05-22 20:18:20,585 - __main__ - INFO - Epoch 1 Loss CE 0.4509
+2026-05-22 20:18:20,686 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(35), np.int64(2): np.int64(55), np.int64(3): np.int64(596), np.int64(4): np.int64(26), np.int64(5): np.int64(434)}
+2026-05-22 20:18:22,220 - __main__ - INFO - Epoch 0 Loss CE 0.7611
+2026-05-22 20:18:23,639 - __main__ - INFO - Epoch 1 Loss CE 0.6152
+2026-05-22 20:18:23,743 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(49), np.int64(1): np.int64(41), np.int64(3): np.int64(2391), np.int64(4): np.int64(3892)}
+2026-05-22 20:18:30,568 - __main__ - INFO - Epoch 0 Loss CE 0.3784
+2026-05-22 20:18:37,152 - __main__ - INFO - Epoch 1 Loss CE 0.2884
+2026-05-22 20:18:37,256 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(90), np.int64(3): np.int64(44), np.int64(4): np.int64(5), np.int64(5): np.int64(83)}
+2026-05-22 20:18:37,693 - __main__ - INFO - Epoch 0 Loss CE 2.2867
+2026-05-22 20:18:37,997 - __main__ - INFO - Epoch 1 Loss CE 2.1131
+2026-05-22 20:18:38,096 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(8), np.int64(1): np.int64(1), np.int64(2): np.int64(81), np.int64(3): np.int64(1646), np.int64(4): np.int64(952), np.int64(5): np.int64(2015)}
+2026-05-22 20:18:43,136 - __main__ - INFO - Epoch 0 Loss CE 0.6407
+2026-05-22 20:18:48,214 - __main__ - INFO - Epoch 1 Loss CE 0.5962
+2026-05-22 20:18:52,398 - __main__ - INFO - Task 1, Epoch 5/5 =>  Test_accy 37.10
+2026-05-22 20:19:26,173 - __main__ - INFO - After Task 1 | Clean Acc: 37.10
+2026-05-22 20:19:32,100 - __main__ - INFO - After Task 1 | FGSM Acc: 27.18
+2026-05-22 20:19:34,944 - __main__ - INFO - After Task 1 | ASR: 0.00
+2026-05-22 20:19:35,264 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(12), np.int64(1): np.int64(35), np.int64(2): np.int64(43), np.int64(3): np.int64(12), np.int64(4): np.int64(5), np.int64(5): np.int64(73), np.int64(6): np.int64(637), np.int64(7): np.int64(70), np.int64(8): np.int64(762), np.int64(9): np.int64(338)}
+2026-05-22 20:19:37,687 - __main__ - INFO - Epoch 0 Loss CE 1.6465
+2026-05-22 20:19:40,008 - __main__ - INFO - Epoch 1 Loss CE 1.2393
+2026-05-22 20:19:40,138 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(35), np.int64(2): np.int64(55), np.int64(3): np.int64(44), np.int64(4): np.int64(2), np.int64(5): np.int64(44), np.int64(6): np.int64(3252), np.int64(7): np.int64(3373)}
+2026-05-22 20:19:47,791 - __main__ - INFO - Epoch 0 Loss CE 0.9882
+2026-05-22 20:19:55,505 - __main__ - INFO - Epoch 1 Loss CE 0.6711
+2026-05-22 20:19:55,618 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(49), np.int64(1): np.int64(41), np.int64(3): np.int64(39), np.int64(4): np.int64(51), np.int64(6): np.int64(804), np.int64(7): np.int64(828), np.int64(8): np.int64(155), np.int64(9): np.int64(3733)}
+2026-05-22 20:20:02,154 - __main__ - INFO - Epoch 0 Loss CE 1.0699
+2026-05-22 20:20:08,176 - __main__ - INFO - Epoch 1 Loss CE 0.7315
+2026-05-22 20:20:08,280 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(180), np.int64(6): np.int64(83), np.int64(7): np.int64(5), np.int64(8): np.int64(16), np.int64(9): np.int64(929)}
+2026-05-22 20:20:09,909 - __main__ - INFO - Epoch 0 Loss CE 1.4955
+2026-05-22 20:20:11,428 - __main__ - INFO - Epoch 1 Loss CE 0.7644
+2026-05-22 20:20:11,542 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(8), np.int64(1): np.int64(1), np.int64(2): np.int64(81), np.int64(3): np.int64(34), np.int64(4): np.int64(20), np.int64(5): np.int64(36), np.int64(6): np.int64(224), np.int64(7): np.int64(724), np.int64(8): np.int64(4067)}
+2026-05-22 20:20:17,306 - __main__ - INFO - Epoch 0 Loss CE 0.8968
+2026-05-22 20:20:22,585 - __main__ - INFO - Epoch 1 Loss CE 0.5207
+2026-05-22 20:20:30,094 - __main__ - INFO - Task 2, Epoch 1/5 =>  Test_accy 15.95
+2026-05-22 20:20:30,114 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(12), np.int64(1): np.int64(35), np.int64(2): np.int64(43), np.int64(3): np.int64(12), np.int64(4): np.int64(5), np.int64(5): np.int64(73), np.int64(6): np.int64(637), np.int64(7): np.int64(70), np.int64(8): np.int64(762), np.int64(9): np.int64(338)}
+2026-05-22 20:20:32,739 - __main__ - INFO - Epoch 0 Loss CE 1.1745
+2026-05-22 20:20:34,904 - __main__ - INFO - Epoch 1 Loss CE 0.9878
+2026-05-22 20:20:35,059 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(35), np.int64(2): np.int64(55), np.int64(3): np.int64(44), np.int64(4): np.int64(2), np.int64(5): np.int64(44), np.int64(6): np.int64(3252), np.int64(7): np.int64(3373)}
+2026-05-22 20:20:42,002 - __main__ - INFO - Epoch 0 Loss CE 0.7647
+2026-05-22 20:20:49,100 - __main__ - INFO - Epoch 1 Loss CE 0.5773
+2026-05-22 20:20:49,241 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(49), np.int64(1): np.int64(41), np.int64(3): np.int64(39), np.int64(4): np.int64(51), np.int64(6): np.int64(804), np.int64(7): np.int64(828), np.int64(8): np.int64(155), np.int64(9): np.int64(3733)}
+2026-05-22 20:20:55,136 - __main__ - INFO - Epoch 0 Loss CE 0.7886
+2026-05-22 20:21:01,089 - __main__ - INFO - Epoch 1 Loss CE 0.6270
+2026-05-22 20:21:01,258 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(180), np.int64(6): np.int64(83), np.int64(7): np.int64(5), np.int64(8): np.int64(16), np.int64(9): np.int64(929)}
+2026-05-22 20:21:03,255 - __main__ - INFO - Epoch 0 Loss CE 0.9986
+2026-05-22 20:21:04,582 - __main__ - INFO - Epoch 1 Loss CE 0.6825
+2026-05-22 20:21:04,697 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(8), np.int64(1): np.int64(1), np.int64(2): np.int64(81), np.int64(3): np.int64(34), np.int64(4): np.int64(20), np.int64(5): np.int64(36), np.int64(6): np.int64(224), np.int64(7): np.int64(724), np.int64(8): np.int64(4067)}
+2026-05-22 20:21:10,381 - __main__ - INFO - Epoch 0 Loss CE 0.6760
+2026-05-22 20:21:15,901 - __main__ - INFO - Epoch 1 Loss CE 0.4576
+2026-05-22 20:21:23,068 - __main__ - INFO - Task 2, Epoch 2/5 =>  Test_accy 23.84
+2026-05-22 20:21:23,076 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(12), np.int64(1): np.int64(35), np.int64(2): np.int64(43), np.int64(3): np.int64(12), np.int64(4): np.int64(5), np.int64(5): np.int64(73), np.int64(6): np.int64(637), np.int64(7): np.int64(70), np.int64(8): np.int64(762), np.int64(9): np.int64(338)}
+2026-05-22 20:21:25,398 - __main__ - INFO - Epoch 0 Loss CE 0.9770
+2026-05-22 20:21:27,639 - __main__ - INFO - Epoch 1 Loss CE 0.9054
+2026-05-22 20:21:27,749 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(35), np.int64(2): np.int64(55), np.int64(3): np.int64(44), np.int64(4): np.int64(2), np.int64(5): np.int64(44), np.int64(6): np.int64(3252), np.int64(7): np.int64(3373)}
+2026-05-22 20:21:35,028 - __main__ - INFO - Epoch 0 Loss CE 0.7119
+2026-05-22 20:21:42,045 - __main__ - INFO - Epoch 1 Loss CE 0.5339
+2026-05-22 20:21:42,161 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(49), np.int64(1): np.int64(41), np.int64(3): np.int64(39), np.int64(4): np.int64(51), np.int64(6): np.int64(804), np.int64(7): np.int64(828), np.int64(8): np.int64(155), np.int64(9): np.int64(3733)}
+2026-05-22 20:21:48,249 - __main__ - INFO - Epoch 0 Loss CE 0.7139
+2026-05-22 20:21:54,298 - __main__ - INFO - Epoch 1 Loss CE 0.5881
+2026-05-22 20:21:54,407 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(180), np.int64(6): np.int64(83), np.int64(7): np.int64(5), np.int64(8): np.int64(16), np.int64(9): np.int64(929)}
+2026-05-22 20:21:56,001 - __main__ - INFO - Epoch 0 Loss CE 0.8986
+2026-05-22 20:21:57,455 - __main__ - INFO - Epoch 1 Loss CE 0.6144
+2026-05-22 20:21:57,566 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(8), np.int64(1): np.int64(1), np.int64(2): np.int64(81), np.int64(3): np.int64(34), np.int64(4): np.int64(20), np.int64(5): np.int64(36), np.int64(6): np.int64(224), np.int64(7): np.int64(724), np.int64(8): np.int64(4067)}
+2026-05-22 20:22:03,034 - __main__ - INFO - Epoch 0 Loss CE 0.5786
+2026-05-22 20:22:08,584 - __main__ - INFO - Epoch 1 Loss CE 0.4231
+2026-05-22 20:22:14,945 - __main__ - INFO - Task 2, Epoch 3/5 =>  Test_accy 24.60
+2026-05-22 20:22:14,953 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(12), np.int64(1): np.int64(35), np.int64(2): np.int64(43), np.int64(3): np.int64(12), np.int64(4): np.int64(5), np.int64(5): np.int64(73), np.int64(6): np.int64(637), np.int64(7): np.int64(70), np.int64(8): np.int64(762), np.int64(9): np.int64(338)}
+2026-05-22 20:22:17,330 - __main__ - INFO - Epoch 0 Loss CE 0.9789
+2026-05-22 20:22:19,711 - __main__ - INFO - Epoch 1 Loss CE 0.8745
+2026-05-22 20:22:19,913 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(35), np.int64(2): np.int64(55), np.int64(3): np.int64(44), np.int64(4): np.int64(2), np.int64(5): np.int64(44), np.int64(6): np.int64(3252), np.int64(7): np.int64(3373)}
+2026-05-22 20:22:27,241 - __main__ - INFO - Epoch 0 Loss CE 0.6373
+2026-05-22 20:22:34,133 - __main__ - INFO - Epoch 1 Loss CE 0.4906
+2026-05-22 20:22:34,288 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(49), np.int64(1): np.int64(41), np.int64(3): np.int64(39), np.int64(4): np.int64(51), np.int64(6): np.int64(804), np.int64(7): np.int64(828), np.int64(8): np.int64(155), np.int64(9): np.int64(3733)}
+2026-05-22 20:22:40,743 - __main__ - INFO - Epoch 0 Loss CE 0.6819
+2026-05-22 20:22:46,599 - __main__ - INFO - Epoch 1 Loss CE 0.5501
+2026-05-22 20:22:46,707 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(180), np.int64(6): np.int64(83), np.int64(7): np.int64(5), np.int64(8): np.int64(16), np.int64(9): np.int64(929)}
+2026-05-22 20:22:48,334 - __main__ - INFO - Epoch 0 Loss CE 0.9416
+2026-05-22 20:22:50,019 - __main__ - INFO - Epoch 1 Loss CE 0.5796
+2026-05-22 20:22:50,190 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(8), np.int64(1): np.int64(1), np.int64(2): np.int64(81), np.int64(3): np.int64(34), np.int64(4): np.int64(20), np.int64(5): np.int64(36), np.int64(6): np.int64(224), np.int64(7): np.int64(724), np.int64(8): np.int64(4067)}
+2026-05-22 20:22:56,058 - __main__ - INFO - Epoch 0 Loss CE 0.6062
+2026-05-22 20:23:01,541 - __main__ - INFO - Epoch 1 Loss CE 0.4063
+2026-05-22 20:23:09,310 - __main__ - INFO - Task 2, Epoch 4/5 =>  Test_accy 29.89
+2026-05-22 20:23:09,318 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(12), np.int64(1): np.int64(35), np.int64(2): np.int64(43), np.int64(3): np.int64(12), np.int64(4): np.int64(5), np.int64(5): np.int64(73), np.int64(6): np.int64(637), np.int64(7): np.int64(70), np.int64(8): np.int64(762), np.int64(9): np.int64(338)}
+2026-05-22 20:23:11,734 - __main__ - INFO - Epoch 0 Loss CE 0.9424
+2026-05-22 20:23:13,971 - __main__ - INFO - Epoch 1 Loss CE 0.8343
+2026-05-22 20:23:14,087 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(35), np.int64(2): np.int64(55), np.int64(3): np.int64(44), np.int64(4): np.int64(2), np.int64(5): np.int64(44), np.int64(6): np.int64(3252), np.int64(7): np.int64(3373)}
+2026-05-22 20:23:21,330 - __main__ - INFO - Epoch 0 Loss CE 0.6557
+2026-05-22 20:23:28,608 - __main__ - INFO - Epoch 1 Loss CE 0.4830
+2026-05-22 20:23:28,732 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(49), np.int64(1): np.int64(41), np.int64(3): np.int64(39), np.int64(4): np.int64(51), np.int64(6): np.int64(804), np.int64(7): np.int64(828), np.int64(8): np.int64(155), np.int64(9): np.int64(3733)}
+2026-05-22 20:23:34,859 - __main__ - INFO - Epoch 0 Loss CE 0.6490
+2026-05-22 20:23:41,075 - __main__ - INFO - Epoch 1 Loss CE 0.5390
+2026-05-22 20:23:41,204 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(180), np.int64(6): np.int64(83), np.int64(7): np.int64(5), np.int64(8): np.int64(16), np.int64(9): np.int64(929)}
+2026-05-22 20:23:42,816 - __main__ - INFO - Epoch 0 Loss CE 1.0545
+2026-05-22 20:23:44,280 - __main__ - INFO - Epoch 1 Loss CE 0.5231
+2026-05-22 20:23:44,409 - __main__ - INFO - Label Distribution: {np.int64(0): np.int64(8), np.int64(1): np.int64(1), np.int64(2): np.int64(81), np.int64(3): np.int64(34), np.int64(4): np.int64(20), np.int64(5): np.int64(36), np.int64(6): np.int64(224), np.int64(7): np.int64(724), np.int64(8): np.int64(4067)}
+2026-05-22 20:23:49,931 - __main__ - INFO - Epoch 0 Loss CE 0.5974
+2026-05-22 20:23:55,300 - __main__ - INFO - Epoch 1 Loss CE 0.3908
+2026-05-22 20:24:01,884 - __main__ - INFO - Task 2, Epoch 5/5 =>  Test_accy 29.82
+2026-05-22 20:24:51,449 - __main__ - INFO - After Task 2 | Clean Acc: 29.82
+2026-05-22 20:25:01,553 - __main__ - INFO - After Task 2 | FGSM Acc: 19.85
+2026-05-22 20:25:06,440 - __main__ - INFO - After Task 2 | ASR: 0.28
